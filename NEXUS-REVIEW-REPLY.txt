@@ -1,0 +1,9 @@
+Hello Nexus review team,
+
+Here is the public GitHub transparency/review repo for the CrossRoad 2.1 English Restoration installer:
+
+[GITHUB_LINK_HERE]
+
+The repo includes installer/launcher source snapshots, release docs, security notes, SHA-256 hashes, and a manifest for the uploaded ZIP. The uploaded EXE is a self-contained installer/launcher package only. It has no telemetry, network calls, updater, hidden downloads, services, or startup persistence. The package is public beta / spot-tested and credits Nataku for the original CrossRoad content.
+
+Thank you.

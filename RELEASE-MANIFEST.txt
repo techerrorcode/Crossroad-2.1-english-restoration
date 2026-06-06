@@ -1,0 +1,12 @@
+CrossRoad 2.1 English Restoration - Final Nexus ZIP Manifest
+Package: CrossRoad-2.1-English-Restoration-TechErrorCode-Public Beta.zip
+Status: public beta / spot-tested; not fully start-to-finish QA completed
+Original CrossRoad content: Nataku
+English restoration/package: TechErrorCode
+
+Relative Path	Size Bytes	SHA-256	Purpose/Category
+CrossRoad-2.1-English-Restoration-TechErrorCode-FullRelease-RC18-VisualPolishD-20260605/CHANGELOG.txt	1297	420febf160354161444b27102f408d1278f1b729bd078c701a6360157ba92a74	release documentation: public beta changelog
+CrossRoad-2.1-English-Restoration-TechErrorCode-FullRelease-RC18-VisualPolishD-20260605/CREDITS.txt	277	ee78192ccca24939a9b5aae9ed16965402e5dac78e1c3ede0fe5ec9d5bbe85e0	release documentation: credits
+CrossRoad-2.1-English-Restoration-TechErrorCode-FullRelease-RC18-VisualPolishD-20260605/Install-CrossRoad-English.exe	1425511936	c2e924f24efb9d2672830183b45662b19f4f5943f800df0c2efb08f59f487331	installer executable: self-contained public installer with embedded CrossRoad English restoration payload
+CrossRoad-2.1-English-Restoration-TechErrorCode-FullRelease-RC18-VisualPolishD-20260605/INSTALL.txt	745	6f8b2d0f7ff7f373e45df07952a01c73702fb024f7862a77d711dcbcd44bbee0	release documentation: install steps
+CrossRoad-2.1-English-Restoration-TechErrorCode-FullRelease-RC18-VisualPolishD-20260605/README.txt	1755	9569e162eb5be7d2c5fc241bac0cedf82218efaa5d6841e1b26d593a02c905ed	release documentation: overview and first-launch instructions
